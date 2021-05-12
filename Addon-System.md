@@ -5,8 +5,8 @@ After you added the Ree6 JAR as a Library you can start creating the Main class 
 
 In this Example we call the Main Class AddonMain:
 
-`
-public class AddonMain implements AddonInterface {
+
+`public class AddonMain implements AddonInterface {
 
     @Override
     public void onEnable() {
@@ -17,5 +17,4 @@ public class AddonMain implements AddonInterface {
     public void onDisable() {
         System.out.println("Shutdown!");
     }
-}
-`
+}`
