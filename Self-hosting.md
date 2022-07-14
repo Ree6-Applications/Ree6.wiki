@@ -4,7 +4,7 @@
 - 2GB Ram
 
 # Setup
-## Pre-Setup
+## Notice
 First we need to decide if you want to use a development build or a release build.<br>
 Incase of a release build download the JAR from [here](https://github.com/Ree6-Applications/Ree6/releases/latest)<br>
 Incase of a development build download the JAR from the latest Github Java CI action [here](https://github.com/Ree6-Applications/Ree6/actions/workflows/cli.yml)
