@@ -16,6 +16,6 @@ If you have downloaded the right jar the only thing you need to do is to run it.
 Incase that you have a headless installation of Java you will need to use this JVM Argument:<br>
 ```-Djava.awt.headless=true```
 <br><br>
-After runinng the jar you will need to update the configuration file check out this for instructions.
+After runinng the jar you will need to update the configuration file check out [this](https://github.com/Ree6-Applications/Ree6/wiki/Configurations#config-file) for instructions.
 
 This should conclude all you need to selfhost Ree6!
