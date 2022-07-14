@@ -1,7 +1,14 @@
 # Welcome to the Ree6 Wiki
+This WIKI Page is mainly for information about Ree6 which is not coverd in the README or anywhere else.
 
 ## Addon System
-Incase you want to develop Addons for Ree6 check out [this](https://github.com/Ree6-Applications/Ree6/wiki/Addon-System)
+Our Addon System is a simple and fast way for users to create Addons for Ree6 by implementing our Addon base.<br>
+We recommend you to read this Wiki-Page [here](https://github.com/Ree6-Applications/Ree6/wiki/Addon-System).
 
 ## Self-hosting
-If you want to host Ree6 yourself check out [this](https://github.com/Ree6-Applications/Ree6/wiki/Self-hosting)
+Selfhosting allows you to create your own instance of Ree6 and even modify it!<br>
+To find out what you have to do to be able to selfhost a instance of Ree6 check out [this](https://github.com/Ree6-Applications/Ree6/wiki/Self-hosting).
+
+## Troubleshooting
+If you have any Issues while using or hosting Ree6 this might help you solve those Issues!<br>
+Read more [here](https://github.com/Ree6-Applications/Ree6/wiki/Troubleshooting)!
