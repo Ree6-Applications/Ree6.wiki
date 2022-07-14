@@ -1,1 +1,1 @@
-The Wiki is still unfinished!
+[Discord Support](https://support.ree6.de)
