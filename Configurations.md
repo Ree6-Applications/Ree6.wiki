@@ -21,5 +21,5 @@ Here you will be able to read and understand all configuration files.
 | `twitter.access.key` | Your Twitter Application Access Key | yourTwitterAccessKey | no |
 | `twitter.access.secret` | Your Twitter Application Access Secret | yourTwitterAccessSecret | no |
 | `youtube.api.key` | Your YouTube Application API Key | youryoutubeapikey | no |
-| `bot.tokens.rel` | Your Discord release Bot Token | ReleaseTokenhere | no |
-| `bot.tokens.dev` | Your Discord development Bot Token | DevTokenhere | no |
+| `bot.tokens.release` | Your Discord release Bot Token | ReleaseTokenhere | no |
+| `bot.tokens.devlopment` | Your Discord development Bot Token | DevTokenhere | no |
