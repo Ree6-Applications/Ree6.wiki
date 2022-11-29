@@ -1,5 +1,3 @@
-##### Note this Wiki will be rewritten.
-
 # Welcome to the Ree6 Wiki
 This WIKI Page is mainly for information about Ree6 which is not coverd in the README or anywhere else.
 
