@@ -28,8 +28,6 @@ Here you will be able to read and understand all configuration files.
 | `reddit.client.secret` | Your Reddit Application Client Secret | yourredditclientsecret | no |
 | `instagram.username` | Your Instagram Username | yourInstagramUsername | no |
 | `instagram.password` | Your Instagram Password | yourInstagramPassword | no |
-| `youtube.api.key` | Your YouTube Application API Key | youryoutubeapikey | no |
-| `youtube.api.key2` | Your YouTube Application API Key | youryoutubeapikey2 | no |
 | `bot.tokens.release` | Your Discord release Bot Token | ReleaseTokenhere | yes (downloaded from release page) |
 | `bot.tokens.beta` | Your Discord betaBot Token | BetaTokenhere| no |
 | `bot.tokens.dev` | Your Discord development Bot Token | DevTokenhere | yes (downloaded from CI) |
