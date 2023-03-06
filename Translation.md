@@ -1,7 +1,7 @@
 # Translations
 The translations are mostly made by the community.
 
-You can support us by participating over here at [Crowdin](https://translate.ree6.de/)
+You can support us by participating over here at [Crowdin](https://crowdin.com/project/ree6)
 
 ## Placeholders
 We use %s for parameters.
