@@ -1,4 +1,4 @@
-# Ree6 Wiki
+## Ree6 Wiki
 This Wiki is being used to provide informations on specific topics that might interest our users.
 
 ## Addon System
