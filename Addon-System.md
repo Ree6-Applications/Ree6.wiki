@@ -1,7 +1,7 @@
 # Welcome to the AddonSystem Page of the Wiki. 
 
 ## Requirements
-Developing with the Ree6 Addon API requires Java 17.
+Developing with the Ree6 Addon API requires Java 17.<br>
 We recommend using Maven or Gradle to import Ree6 as a Library file into your project.
 
 Example for Maven:
@@ -45,8 +45,8 @@ After implementing the AddonInterface you should start with the onEnable and onD
 ```
 ## Creating a command!
 
-To create a command we need to first understand the concept behind the Ree6 Command System.
-We have a `CommandManager` which is handling all the internal works like command parameter parsing and more!
+To create a command we need to first understand the concept behind the Ree6 Command System.<br>
+We have a `CommandManager` which is handling all the internal works like command parameter parsing and more!<br>
 For a command we need to create a class implements the `ICommand` class and having the `Command` Annonciation.
 
 Lets make a command together called ``PongCommand``:
@@ -70,17 +70,17 @@ public class PongCommand extends ICommand {
 }
 ```
 
-When creating the commands you will need to implement these 3 methods to work with them.
-The `onPerform` method is where you are going to do most of the stuff.
-I will give you a `CommandEvent` as parameter which will contain informations like:
+When creating the commands you will need to implement these 3 methods to work with them.<br>
+The `onPerform` method is where you are going to do most of the stuff.<br>
+I will give you a `CommandEvent` as parameter which will contain informations like:<br>
 * Has this Command been executed as SlashCommand?
 * Who executed this Command?
 * In which Guild has this Command been executed?
 
-Now, lets continue with our work!
-Since we want the Bot to respond with `Pong!` when someone writes `/ping` or `ree!ping`
-We need to go into the `onPerform` method and respond to it!
-For this we can use the internal reply method.
+Now, lets continue with our work!<br>
+Since we want the Bot to respond with `Pong!` when someone writes `/ping` or `ree!ping`<br>
+We need to go into the `onPerform` method and respond to it!<br>
+For this we can use the internal reply method.<br>
 Just like this:
 ```java
 @Override
@@ -88,3 +88,47 @@ public void onPerform(CommandEvent commandEvent) {
     commandEvent.reply("Pong!");
 }
 ```
+
+## Register the command.
+Well now that we finished our great `PongCommand` we will need to register it!<br>
+
+How do we do that?<br>
+Simple, we go into our Main class into the `onEnable` method and tell the `CommandManager` to add it into the system!
+
+It would look like this:
+```java
+@Override
+public void onEnable() {
+    System.out.println("Start!");
+    Main.getInstance().getCommandManager().addCommand(new PongCommand());
+}
+```
+
+But we shouldn't forget to also remove the Command once the Addon shutsdown!<br>
+You can do this like this:
+```java
+@Override
+public void onDisable() {
+    System.out.println("Goodybye!");
+    Main.getInstance().getCommandManager().removeCommand(new PongCommand());
+}
+```
+
+## The missing Addon.yml
+To let Ree6 now where to look you will need to create a `Addon.yml`!<br>
+In this you will need to add the name of the Addon, the Author name, the path to the main class, the version of the addon, the version of Ree6 it has been made for!<br>
+For example addon it would looks like this:
+```yaml
+name: Pong Command
+version: 1.0
+api-version: 2.4.11
+author: Presti
+main: de.presti.pongcommand.AddonMain
+```
+
+## Finishing up!
+You should be ready to go with your Addon!<br>
+Now you will need to export it either via Maven, Gradle or any desired way you have!
+
+After exporting it you just need to put it into the `addons` folder of Ree6!<br>
+You can either restart Ree6 to load the addon or use the `/addon load NAME` to load it!
