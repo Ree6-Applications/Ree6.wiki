@@ -1,5 +1,4 @@
 # Addon System
-## OUTDATED (since 1.7.0)
 
 To simpley add Commands you can create a new Class which extends Command(de.presti.ree6.commands.Command)
 We testing purpose we are going to create a class called TestCommand(how original)
