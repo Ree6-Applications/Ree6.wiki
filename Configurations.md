@@ -1,5 +1,9 @@
 # Configurations
-Here you will be able to read and understand all configuration files.
+This page contains the entire config file content as a table, we have marked what you will need to run the bot.
+And its default values and descriptions/explanations.
+
+## NOTE
+The current content is based on the unrelease Ree6 V3 version.
 
 ## Config file
 | Name | Description | default | required |
