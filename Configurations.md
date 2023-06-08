@@ -30,6 +30,9 @@ The current content is based on the unrelease Ree6 V3 version.
 | `bot.misc.support` | The Support Server Link of the Bot. | https://support.ree6.de | no |
 | `bot.misc.github` | The GitHub Link of the Bot. | https://github.ree6.de | no |
 | `bot.misc.website` | The Website Link of the Bot. | https://ree6.de | no |
+| `bot.misc.webinterface` | The Webinterface Link of the Bot. | https://cp.ree6.de | no |
+| `bot.misc.record` | The Recording Link of the Bot. | https://cp.ree6.de/external/recording | no |
+| `bot.misc.twitchAuth` | The Twitch AuthenticationLink of the Bot. | https://cp.ree6.de/external/twitch | no |
 | `bot.misc.advertisement` | The Advertisement in Embed Footers and the rest. | powered by Tube-hosting | no |
 | `bot.misc.name` | The Name of the Bot. | Ree6 | yes |
 | `bot.misc.shards` | The shard amount of the Bot. Check out https://anidiots.guide/understanding/sharding/#sharding for more information. | 1 | yes |
@@ -56,12 +59,14 @@ The current content is based on the unrelease Ree6 V3 version.
 | `bot.misc.modules.games` | Enable the Games module. | true | no |
 | `bot.misc.modules.reactionroles` | Enable the reaction-roles module. | true | no |
 | `bot.misc.modules.slashcommands` | Enable the slash-commands support. | true | no |
+| `bot.misc.modules.messagecommands` | Enable the message-commands support. | true | no |
 | `heartbeat.url` | The URL to the Heartbeat-Server | none | no |
 | `heartbeat.interval` | The Interval of the Heartbeat | 60 | no |
 | `dagpi.apitoken` | Your Dagpi.xyz API-Token, for tweet image generation! | DAGPI.xyz API-Token | no |
 | `amari.apitoken` | Your Amari API-Token, for Amari Level imports! | Amari API-Token | no |
 | `openai.apiToken` | Your OpenAI API-Token, for ChatGPT! | OpenAI API-Token | no |
 | `openai.apiUrl` | The URL to the OpenAI API. | https://api.openai.com/v1/chat/completions | no |
+| `openai.model` | The Model used for the OpenAI API. | gpt-3.5-turbo-0301 | no |
 | `sentry.dsn` | Your Sentry DSN, for error reporting! | yourSentryDSNHere | no |
 | `spotify.client.id` | Your Spotify Application Client Id | yourspotifyclientid | no |
 | `spotify.client.secret` | Your Spotify Application Client Secret | yourspotifyclientsecret | no |
