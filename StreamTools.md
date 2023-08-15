@@ -55,7 +55,7 @@ ID - NAME
 ## Manage
 This Command allows you to manage your Stream-Actions.<br>
 Before being able to use any of these you will need to already have a Stream-Action.<br>
-For that check out THISSSS!<br>
+For that check out [this](https://github.com/Ree6-Applications/Ree6/wiki/StreamTools#create)!<br>
 ```
 /stream-action manage
 ```
@@ -119,7 +119,7 @@ For that we will use a Stream-Action we previously created called ``TTS``!<br>
 /stream-action manage listener name:TTS listener:redemption REDEMPTIONID
 ```
 
-And the ``REDEMPTIONID`` will be the redemption ID that you found with the points command hererererere!<br>
+And the ``REDEMPTIONID`` will be the redemption ID that you found with the [points command](https://github.com/Ree6-Applications/Ree6/wiki/StreamTools#points)!<br>
 
 -----------------------
 
@@ -148,7 +148,7 @@ And the ``VOICEID`` will be the channel ID of the Voicechannel!<br>
 
 ### Listen
 And at last we need to tell the Stream-Action to listen to a specific Redemption!<br>
-For that we need the ``REDEMPTIONID`` we can get that one by running the points HEREREREERE command!<br>
+For that we need the ``REDEMPTIONID`` we can get that one by running the [points command](https://github.com/Ree6-Applications/Ree6/wiki/StreamTools#points)!<br>
 Once you have the right ID we execute this command:
 ```
 /stream-action manage listen name:TTS listen:redemption REDEMPTIONID
