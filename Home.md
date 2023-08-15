@@ -3,7 +3,7 @@ This Wiki is being used to provide informations on specific topics that might in
 
 ## StreamTools
 This documentation explains you how to use our StreamTools for Content Creators!<br>
-Check it out [here](https://github.com/Ree6-Applications/Ree6/wiki/StreamTools)
+Check it out [here](https://github.com/Ree6-Applications/Ree6/wiki/StreamTools)!
 
 ## Addon System
 Our Addon System is a simple and fast way for users to create Addons for Ree6 by implementing our Addon base.<br>
